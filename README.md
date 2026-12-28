@@ -1,184 +1,78 @@
-<!-- ============ HEADER BANNER (animated wave) ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f0c29,50:302b63,100:24c6dc&text=ISHANT%20UPADHYAY&fontColor=ffffff&fontSize=52&fontAlignY=36&animation=fadeIn&desc=ISHANT.IBP%20%E2%80%A2%20MERN%20Developer%20%E2%80%A2%20Founder%20of%20Zenzy&descSize=18&descAlignY=58&stroke=ffffff&strokeWidth=0" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0f0c29,50:302b63,100:24c6dc&text=Ishant%20Upadhyay&fontColor=ffffff&fontSize=54&fontAlignY=36&animation=fadeIn&desc=Founder%20of%20Zenzy%20%E2%80%A2%20Full-stack%20developer&descSize=18&descAlignY=57" width="100%" alt="Ishant Upadhyay, founder of Zenzy and full-stack developer"/>
 
-<!-- Typing animation -->
-<a href="https://ishantupadhyay.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=24C6DC&center=true&vCenter=true&multiline=false&width=720&lines=Hi%2C+I'm+Ishant+%F0%9F%91%8B;B.Tech+CSE+Student+%40+VGU+Jaipur;MERN+Stack+Developer+%F0%9F%9A%80;Founder+of+Zenzy+%F0%9F%92%A1;Building+IBP+OS+%E2%80%94+my+own+language+%26+browser+OS+%F0%9F%96%A5%EF%B8%8F" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=24C6DC&center=true&vCenter=true&width=700&lines=I+build+the+tools+I+wish+existed.;Currently+building+IBP+OS+and+Zenzy.;B.Tech+CSE+at+VGU+Jaipur%2C+2025-2029." alt="I build the tools I wish existed"/>
 
 <br/>
 
-<!-- Social badges -->
-<a href="https://ishantupadhyay.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ishantupadhyay.vercel.app-24C6DC?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0f0c29" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/ishant-upadhyay-550027386/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0c29" alt="LinkedIn"/></a>
-<a href="mailto:YOUR_EMAIL_HERE"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f0c29" alt="Email"/></a>
-<a href="https://github.com/ibpofficial"><img src="https://img.shields.io/github/followers/ibpofficial?label=Followers&style=for-the-badge&logo=github&color=302b63&labelColor=0f0c29" alt="Followers"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=ibpofficial&label=Profile%20Views&color=24c6dc&style=for-the-badge&labelColor=0f0c29" alt="Profile views"/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f0c29?style=for-the-badge&logo=vercel&logoColor=white)](https://ishantupadhyay.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-302b63?style=for-the-badge)](https://www.linkedin.com/in/ishant-upadhyay-550027386/)
+[![Email](https://img.shields.io/badge/Email-24c6dc?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ishantpbupadhyay@gmail.com)
 
 </div>
 
-<br/>
+```console
+ishant@IBP:~$ whoami
+Developer and founder. I like clean interfaces and shipping real products.
 
-<!-- ============ ABOUT ============ -->
-## ⚡ About Me
+ishant@IBP:~$ ps --running
+Zenzy    IBP OS    VERISIGHT
+```
+
+## Selected work
 
 <table>
 <tr>
-<td width="62%" valign="top">
-
-```js
-const ishant = {
-  name:      "Ishant Upadhyay",
-  alias:     "ISHANT.IBP",
-  education: "B.Tech CSE @ VGU Jaipur (2025 – 2029)",
-  role:      ["MERN Stack Developer", "Founder of Zenzy"],
-  buildingNow: ["IBP OS", "IBP Language", "Hackathon Projects"],
-  loves:     ["Clean UI", "Smooth animations", "Shipping real products"],
-  motto:     "Build it. Break it. Ship it. 🚀"
-};
-```
-
+<td width="50%" valign="top">
+<h3><a href="https://ibpofficial.github.io/ibp-os/">IBP OS</a></h3>
+A browser OS and workbench for designing your own programming language.<br/><br/>
+<code>TypeScript</code> <code>React</code> <code>Vite</code>
 </td>
-<td width="38%" align="center" valign="middle">
-
-<img src="https://raw.githubusercontent.com/Platane/Platane/master/assets/dino.svg" width="0" height="0" alt=""/>
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" alt="coding gif"/>
-
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ibpofficial/VERISIGHT">VERISIGHT</a></h3>
+AI identity and document screening, built for Smart India Hackathon 2026.<br/><br/>
+<code>Python</code> <code>AI</code>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3><a href="https://github.com/ibpofficial/webhookarcade">Webhook Arcade</a></h3>
+Capture, replay and stress-test webhooks.<br/><br/>
+<code>TypeScript</code> <code>Open source</code>
+</td>
+<td valign="top">
+<h3><a href="https://ibptimebook.vercel.app/">IBP Timetable</a></h3>
+Constraint-based scheduling for schools and colleges.<br/><br/>
+<code>TypeScript</code> <code>Python</code> <code>OR-Tools</code>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3><a href="https://github.com/ibpofficial/SIH">FreightIQ</a></h3>
+Bulk cargo chartering and procurement decisions.<br/><br/>
+<code>TypeScript</code> <code>Node.js</code> <code>Docker</code>
+</td>
+<td valign="top">
+<h3><a href="https://www.zenzy.shop/">Zenzy</a></h3>
+The product I founded and am building.<br/><br/>
+<code>Next.js</code> <code>TypeScript</code>
 </td>
 </tr>
 </table>
 
-- 🔭 Currently building **IBP OS**: a browser-based OS with its own programming language (**IBP**, `.IBP` files)
-- 🌱 Leveling up in **full-stack web**, **AI-powered products**, and **product architecture**
-- 🏗️ Founder of **Zenzy**, turning ideas into real products
-- 🏆 Hackathon builder: **Smart Automation** (Municipal Road-Repair Prioritizer & Crew Scheduler)
-- 🎨 My [portfolio](https://ishantupadhyay.vercel.app/) is built with React, Vite, Tailwind and Three.js
-
-<br/>
-
-<!-- ============ TECH STACK ============ -->
-## 🛠️ Tech Stack
+## Toolkit
 
 <div align="center">
 
-**Languages**
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,c,react,nextjs,vite,tailwind,threejs,redux&perline=12" alt="Languages and frontend tools"/>
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,c,html,css&theme=dark" alt="languages"/>
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,redux&theme=dark" alt="frontend"/>
-
-**Backend & Database**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase&theme=dark" alt="backend"/>
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,vercel,figma,vscode,postman,linux&theme=dark" alt="tools"/>
-
-</div>
-
-<br/>
-
-<!-- ============ FEATURED PROJECTS ============ -->
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/ibpofficial/IBP-os">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ibpofficial&repo=IBP-os&theme=tokyonight&hide_border=true&border_radius=14" alt="IBP-os"/>
-</a>
-<a href="https://ishantupadhyay.vercel.app/">
-  <img src="https://img.shields.io/badge/%F0%9F%8C%90%20Live-Portfolio-24C6DC?style=for-the-badge&labelColor=0f0c29" alt="Live portfolio"/>
-</a>
-
-</div>
-
-| Project | What it is | Stack |
-|---|---|---|
-| 🖥️ **IBP OS** | Browser-based OS with its own language (IBP), editor (IBP Studio), CLI and virtual filesystem `IBP://` | React · TypeScript · Web APIs |
-| 🌐 **ISHANT.IBP Portfolio** | Personal portfolio and engineering showcase | React · Vite · Tailwind · Three.js · Vercel |
-| 🚧 **Road-Repair Prioritizer** | Ranks road complaints by severity and schedules repair crews | React · Node/Express · PostgreSQL · Leaflet |
-| 💡 **Zenzy** | My startup venture | MERN · AI |
-
-<br/>
-
-<!-- ============ GITHUB STATS ============ -->
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="190" src="https://github-readme-stats.vercel.app/api?username=ibpofficial&show_icons=true&theme=tokyonight&hide_border=true&border_radius=14&count_private=true&include_all_commits=true" alt="stats"/>
-<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ibpofficial&layout=compact&theme=tokyonight&hide_border=true&border_radius=14&langs_count=8" alt="top languages"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ibpofficial&theme=tokyonight&hide_border=true&border_radius=14" alt="streak"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,firebase,docker,git,github,vercel,figma,postman,linux&perline=12" alt="Backend and developer tools"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ibpofficial&theme=tokyo-night&hide_border=true&area=true&radius=14&custom_title=Contribution%20Graph" width="100%" alt="activity graph"/>
+**Open to internships, hackathon teams and ambitious ideas.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:0f0c29,50:302b63,100:24c6dc" width="100%" alt=""/>
 
 </div>
-
-<br/>
-
-<!-- ============ TROPHIES ============ -->
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ibpofficial&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="trophies"/>
-
-</div>
-
-<br/>
-
-<!-- ============ SNAKE ANIMATION ============ -->
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ibpofficial/ibpofficial/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ibpofficial/ibpofficial/output/github-contribution-grid-snake.svg"/>
-  <img alt="snake animation" src="https://raw.githubusercontent.com/ibpofficial/ibpofficial/output/github-contribution-grid-snake-dark.svg"/>
-</picture>
-
-</div>
-
-<br/>
-
-<!-- ============ CODE QUOTE ============ -->
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote"/>
-
-</div>
-
-<br/>
-
-<!-- ============ CONNECT ============ -->
-## 🤝 Let's Connect
-
-<div align="center">
-
-Open to **collaborations**, **hackathon teams**, **internships**, and **cool ideas**.
-
-<a href="https://ishantupadhyay.vercel.app/"><img src="https://img.shields.io/badge/Visit%20My%20Portfolio-24C6DC?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f0c29"/></a>
-<a href="https://www.linkedin.com/in/ishant-upadhyay-550027386/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0c29"/></a>
-
-<br/><br/>
-
-<sub>⭐ If you like my work, drop a star on a repo. It keeps me building!</sub>
-
-</div>
-
-<!-- ============ FOOTER (animated wave) ============ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:24c6dc,50:302b63,100:0f0c29&section=footer&reversal=true" width="100%" alt="footer"/>
